@@ -138,7 +138,7 @@ const RecommendedCheckboxList = () => {
                             <div className={`${styles.icons} s-flex ai-ct`}>
                                 <img src={airlist[item]?.picture ?? defaultAir} alt=""/>
                             </div>
-                            <span>{airlist[item].title}</span>
+                            <span>{airlist[item]?.title ?? item}</span>
                         </div>
                     }
                     sx={{
@@ -323,7 +323,7 @@ const FilterComponent = () => {
                             filterData.airline.map(item => (
                                 <div className={`${styles.fliterLi} s-flex ai-st cursor-p`} key={item}>
                                     <div className={styles.label}>
-                                        <span>{airlist[item].title}</span>
+                                        <span>{airlist[item]?.title ?? item}</span>
                                     </div>
                                 </div>
                             ))
