@@ -22,6 +22,7 @@ import fs from '@/assets/air/fs.webp'
 import k9 from '@/assets/air/k9.webp'
 import j4 from '@/assets/air/j4.png'
 import rx from '@/assets/air/rx.webp'
+import rj from '@/assets/air/rj.webp'
 
 import {resolveLocale} from "@/utils/local.ts";
 
@@ -247,7 +248,7 @@ export function genRandomKey() {
 }
 
 
-export const airlist: Record<string, AirlineInfo> = {
+export const airlist: Record<string, AirlineInfo | undefined> = {
     'API-C6-V1': { picture: c6, title: 'Centrum Air' },
     'API-FZ-V1': { picture: fz, title: 'Flydubai' },
     'API-B2-V1': { picture: b2, title: 'Belarusian' },
@@ -265,6 +266,7 @@ export const airlist: Record<string, AirlineInfo> = {
     'API-FS-V1': { picture: fs, title: 'FlyArystan' },
     'API-K9-V1': { picture: k9, title: 'TezJet' },
     'API-RX-V1': { picture: rx, title: 'Riyadh Air' },
+    'API-RJ-V1': { picture: rj, title: 'Royal Jordanian Airlines' },
 }
 
 export const cabinOptions = [

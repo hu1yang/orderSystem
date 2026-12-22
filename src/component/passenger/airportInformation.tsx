@@ -81,7 +81,7 @@ const AirportInformation = memo(({segments,amounts}:{
                 {/*    }*/}
                 {/*}}/>*/}
 
-                <Avatar alt={airlist[channelCode].title} src={airlist[channelCode]?.picture ?? defaultAir} sx={{ width: 40, height: 40 }} />
+                <Avatar alt={airlist[channelCode]?.title ?? channelCode} src={airlist[channelCode]?.picture ?? defaultAir} sx={{ width: 40, height: 40 }} />
                 <div className={`${styles.firportDateLabel} s-flex ai-ct`}>
                     <Itinerary segments={segments} />
                     <Divider orientation="vertical" variant="middle" sx={{
